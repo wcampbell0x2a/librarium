@@ -23,7 +23,7 @@ std = ["deku/std", "no_std_io2/std", "alloc"]
 alloc = ["deku/alloc", "no_std_io2/alloc"]
 
 [dependencies]
-deku = { version = "0.20.2", default-features = false }
+deku = { version = "0.21.0", default-features = false }
 log = "0.4.22"
 no_std_io2 = { version = "0.9.1", default-features = false }
 num = { version = "0.4.3", default-features = false }
@@ -34,6 +34,6 @@ document-features = { version = "0.2.10", optional = true }
 [dev-dependencies]
 proptest = "1"
 tempfile = "3.9.0"
-test-assets-ureq = "0.6.1"
+test-assets-ureq = "0.7.0"
 test-log = "0.2.16"
 toml = "1"
